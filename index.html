@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yash Dipakbhai Rajvadi | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+background:radial-gradient(circle at top,#0a1a3a,#020617);
+color:#ffffff;
+line-height:1.6;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+background:linear-gradient(135deg,#020617,#0a1a3a,#020617);
+}
+
+.tech-bg{
+position:absolute;
+inset:0;
+background:
+linear-gradient(120deg,rgba(15,23,42,0.95),rgba(10,26,58,0.95)),
+repeating-linear-gradient(
+90deg,
+rgba(56,189,248,0.08) 0,
+rgba(56,189,248,0.08) 1px,
+transparent 1px,
+transparent 80px
+);
+animation:moveGrid 20s linear infinite;
+}
+
+@keyframes moveGrid{
+from{background-position:0 0;}
+to{background-position:1000px 0;}
+}
+
+.hero-content{position:relative;z-index:2;}
+.glitch{
+font-size:3.5rem;
+position:relative;
+}
+
+.glitch::before,
+.glitch::after{
+content:attr(data-text);
+position:absolute;
+left:0;
+width:100%;
+color:#38bdf8;
+overflow:hidden;
+clip:rect(0,900px,0,0);
+animation:glitch 2.5s infinite linear alternate-reverse;
+}
+
+.glitch::after{
+color:#22d3ee;
+animation-delay:1.2s;
+}
+
+@keyframes glitch{
+0%{clip:rect(20px,9999px,40px,0);}
+50%{clip:rect(60px,9999px,90px,0);}
+100%{clip:rect(10px,9999px,70px,0);}
+}
+
+section{padding:80px 10%;}
+h2{
+font-size:2.5rem;
+margin-bottom:20px;
+position:relative;
+}
+
+h2::after{
+content:'';
+width:80px;
+height:3px;
+background:#38bdf8;
+position:absolute;
+bottom:-8px;
+left:0;
+}
+
+.card{
+background:rgba(10,26,58,0.85);
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 25px rgba(56,189,248,0.25);
+margin-bottom:25px;
+backdrop-filter:blur(6px);
+transition:0.4s ease;
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.02);
+box-shadow:0 0 35px rgba(56,189,248,0.45);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:30px;
+margin-top:40px;
+font-size:0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="tech-bg"></div>
+<div class="hero-content" data-aos="zoom-in">
+<h1 class="glitch" data-text="Yash Dipakbhai Rajvadi">Yash Dipakbhai Rajvadi</h1>
+<p>Jr. Account Executive & Data Analyst</p>
+<h3 style="margin-top:10px;font-weight:400;">Wishing you a great day — explore, connect, and feel inspired</h3>
+</div>
+</header>
+
+<section>
+<h2 data-aos="fade-right">About Me</h2>
+<div class="card" data-aos="fade-up">
+<p>Detail-oriented Accounting graduate with hands-on experience in financial modelling and database querying from academic projects.</p>
+<p>An energetic and empathetic professional with exceptional communication and conflict resolution skills, complemented by strong data analysis expertise to interpret insights and drive informed decision-making while effectively managing diverse queries.</p>
+<p><strong>Career Goal:</strong> Ambitious commerce professional seeking to advance expertise in Accounting and Data Science.</p>
+</div>
+</section>
+
+<section>
+<h2 data-aos="fade-right">Professional Experience</h2>
+<div class="grid">
+
+<div class="card" data-aos="flip-left">
+<h3>West Coast Corrotech Service LLP (Adani Group)</h3>
+<p><strong>Position:</strong> Production Analysis & Jr. Accountant</p>
+<p><strong>Duration:</strong> 1.5+ Years</p>
+<p>Daily Production Reporting to management, resolving operational queries, bookkeeping and handling basic account transactions.</p>
+<p>Company specializes in hot dip galvanizing of solar structure materials and manufacturing fasteners and industrial products.</p>
+</div>
+
+<div class="card" data-aos="flip-right">
+<h3>Industrial Steels Distributors</h3>
+<p><strong>Position:</strong> Sales Department & Bookkeeping</p>
+<p><strong>Duration:</strong> 2 Years</p>
+<p>Managed daily sales entries, professional emailing, client coordination, accounts handling and daily reporting processes.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 data-aos="fade-right">Technical Knowledge</h2>
+<div class="grid">
+<div class="card" data-aos="zoom-in">Financial Accounting & GST</div>
+<div class="card" data-aos="zoom-in">Tally, SAP & Accounting Software</div>
+<div class="card" data-aos="zoom-in">Advanced Excel & Pivot Tables</div>
+<div class="card" data-aos="zoom-in">Power BI / Tableau</div>
+<div class="card" data-aos="zoom-in">Data Cleaning & Visualization</div>
+<div class="card" data-aos="zoom-in">Statistical Analysis</div>
+<div class="card" data-aos="zoom-in">Team Leadership & Teamwork</div>
+</div>
+</section>
+
+<section>
+<h2 data-aos="fade-right">Core Competencies</h2>
+<div class="grid">
+<div class="card" data-aos="zoom-in">Efficient Multi-tasking in Fast-paced Environments</div>
+<div class="card" data-aos="zoom-in">Team Handling & Collaborative Teamwork</div>
+<div class="card" data-aos="zoom-in">Operations & Workflow Management</div>
+<div class="card" data-aos="zoom-in">Accurate Bookkeeping & Record Maintenance</div>
+<div class="card" data-aos="zoom-in">Practical Knowledge of MS Office Tools</div>
+<div class="card" data-aos="zoom-in">Supervisory & On-ground Coordination Skills</div>
+</div>
+</section>
+
+<section>
+<h2 data-aos="fade-right">Contact Information</h2>
+<div class="card" data-aos="zoom-in">
+<p><strong>Email:</strong> rajvadiyash9824@gmail.com</p>
+<p><strong>Phone:</strong> 6353321741</p>
+<p><strong>Location:</strong> Ahmedabad, Gujarat, India</p>
+</div>
+</section>
+
+<footer>
+© 2026 Yash Dipakbhai Rajvadi | Advanced Animated Professional Portfolio
+</footer>
+
+<script>
+AOS.init({duration:1200,once:true});
+</script>
+
+</body>
+</html>
